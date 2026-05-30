@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>공룡 게임</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="character-selector">
+            <button class="character-btn" id="marioBtn">👨 마리오</button>
+            <button class="character-btn active" id="greenDinoBtn">🦖 공룡(초록)</button>
+            <button class="character-btn" id="pinkDinoBtn">🦕 공룡(핑크)</button>
+        </div>
+        <div class="difficulty-selector">
+            <button class="difficulty-btn" id="easyBtn">😊 쉬움</button>
+            <button class="difficulty-btn active" id="normalBtn">😎 중간</button>
+            <button class="difficulty-btn" id="hardBtn">🔥 어려움</button>
+        </div>
+        <div class="theme-selector">
+            <button class="theme-btn active" id="desertBtn">🏜️ 사막</button>
+            <button class="theme-btn locked" id="oceanBtn">🔒 바다 (50점)</button>
+            <button class="theme-btn locked" id="cityBtn">🔒 도시 (100점)</button>
+        </div>
+        <div class="score-board">
+            <span id="difficultyLabel">난이도: 😎 중간</span>
+            <span style="margin-left: 20px;">점수: <span id="score">0</span></span>
+            <span style="margin-left: 20px;">최고: <span id="highScore">0</span></span>
+        </div>
+        <canvas id="gameCanvas" width="800" height="200"></canvas>
+        <div class="touch-area" id="jumpButton">
+            탭하여 점프 🦖
+        </div>
+        <div class="controls">
+            화면을 탭하거나 스페이스바를 눌러 점프하세요
+        </div>
+        <div class="game-over" id="gameOver">
+            <h2>게임 오버!</h2>
+            <button class="restart-btn" id="restartBtn">다시 시작</button>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
